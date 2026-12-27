@@ -70,20 +70,26 @@ git clone https://github.com/khushi1-debug/YOUR_REPOSITORY_NAME.git
 Frontend
 
 ```bash
-cd client
+cd Frontend
 npm install
-npm start
+npm run dev
 ```
 
 Backend
 
 ```bash
-cd server
+cd backend
 npm install
-npm start
+node server.js
 ```
 
 ---
+
+### Test it.
+Test it. Open the link shown in window 2 (usually http://localhost:5173), paste this and click Review:
+```js
+function divide(a, b) { return a / b }
+```
 
 ## 👩‍💻 Author
 
